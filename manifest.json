@@ -1,0 +1,10 @@
+{
+	"id": "pdf2md-ocr",
+	"name": "PDF2MD (markitdown + OCR)",
+	"version": "2.1.0",
+	"minAppVersion": "0.15.0",
+	"description": "Convert PDFs, Office documents, and images to Markdown via Microsoft's Markitdown, with an automatic local OCR fallback (ocrmypdf/Tesseract) for scanned/image-only PDFs. Fork of obsidian-markitdown by Ethan Troy.",
+	"author": "Jonas Hahn (fork of Ethan Troy's obsidian-markitdown)",
+	"authorUrl": "https://github.com/jhahn-bh",
+	"isDesktopOnly": true
+}
